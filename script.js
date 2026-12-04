@@ -1,6 +1,6 @@
 // Add your Supabase Project URL and Publishable key here.
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
+const SUPABASE_URL = "https://nauzeltoasnpcnzxjfwn.supabase.co/rest/v1/";
+const SUPABASE_KEY = "sb_publishable_06hiqibzjeiL56Tp8LRa0Q_Ig-c6VV4";
 
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
