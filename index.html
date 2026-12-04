@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Login System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="box hidden" id="signupBox">
+    <h2>Sign Up</h2>
+    <input type="text" id="signupUser" placeholder="Username" maxlength="20">
+    <input type="password" id="signupPass" placeholder="Password">
+    <p id="strengthText"></p>
+    <input type="password" id="signupPass2" placeholder="Confirm password">
+    <button onclick="signUp()">Create Account</button>
+    <p class="message" id="signupMsg"></p>
+    <p>Already have an account? <a href="#" onclick="showBox('loginBox')">Log in</a></p>
+  </div>
+
+  <div class="box" id="loginBox">
+    <h2>Log In</h2>
+    <input type="text" id="loginUser" placeholder="Username" maxlength="20">
+    <input type="password" id="loginPass" placeholder="Password">
+    <button id="loginBtn" onclick="logIn()">Log In</button>
+    <p class="message" id="loginMsg"></p>
+    <p>No account yet? <a href="#" onclick="showBox('signupBox')">Sign up</a></p>
+  </div>
+
+  <div class="box hidden" id="welcomeBox">
+    <h2 id="welcomeText"></h2>
+    <button onclick="logOut()">Log Out</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>

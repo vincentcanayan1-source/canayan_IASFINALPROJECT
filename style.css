@@ -1,0 +1,88 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298, #6a82fb);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  background: white;
+  width: 320px;
+  padding: 30px 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  text-align: center;
+  animation: appear 0.4s;        
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+  color: #1e3c72;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;        
+  padding: 12px;
+  margin: 8px 0;
+  border: 2px solid #dde3ee;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2a5298;           
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background: linear-gradient(135deg, #2a5298, #6a82fb);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+a {
+  color: #2a5298;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+p {
+  font-size: 14px;
+  color: #555;
+}
+
+.hidden { display: none; }
+.message { color: #d93025; }
+.weak   { color: #d93025; font-weight: bold; }
+.medium { color: #f39c12; font-weight: bold; }
+.strong { color: #27ae60; font-weight: bold; }
